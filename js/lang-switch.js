@@ -5,13 +5,13 @@
     // Storage key for language preference
     const STORAGE_KEY = 'site-lang-preference';
 
-    // Get saved language preference or default to Chinese
+    // Get saved language preference or default to English
     function getInitialLang() {
         try {
             const saved = localStorage.getItem(STORAGE_KEY);
-            return saved || 'zh'; // Default to Chinese
+            return saved || 'en'; // Default to English
         } catch (e) {
-            return 'zh'; // Fallback to Chinese if localStorage is unavailable
+            return 'en'; // Fallback to English if localStorage is unavailable
         }
     }
 
@@ -49,7 +49,7 @@
         saveLang(lang);
     };
 
-    // Initialize on load (default to Chinese, use saved preference if available)
+    // Initialize on load (default to English, use saved preference if available)
     const initLang = getInitialLang();
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', () => {

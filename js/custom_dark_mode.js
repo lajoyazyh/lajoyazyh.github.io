@@ -50,7 +50,7 @@
         Object.assign(btn.style, {
             position: 'fixed',
             bottom: '20px',
-            left: '20px',
+            right: '20px',
             width: '44px',
             height: '44px',
             borderRadius: '50%',

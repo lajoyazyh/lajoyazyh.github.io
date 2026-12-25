@@ -242,7 +242,7 @@
 
         // Update button texts based on language
         function updateButtonTexts() {
-          var currentLang = localStorage.getItem('site-lang-preference') || 'zh';
+          var currentLang = localStorage.getItem('site-lang-preference') || 'en';
           var buttons = container.querySelectorAll('[data-view]');
           buttons.forEach(function(btn) {
             var zhText = btn.getAttribute('data-zh');
